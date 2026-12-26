@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>小黑黑工具箱｜SiuHakHak Toolbox</title>
-<meta name="description" content="小黑黑工具箱（SiuHakHak Toolbox）：免安裝、線上就能用的小工具集合：PSD/AI 線上看圖轉 PDF、九宮格筆劃輸入法、小黑黑剪片室、模型檢查器、小黑黑 AR Studio。">
+<meta name="description" content="小黑黑工具箱（SiuHakHak Toolbox）：免安裝、線上就能用的小工具集合：PSD/AI 線上看圖轉 PDF、九宮格筆劃輸入法、小黑黑剪片室、小黑黑模型檢查器、小黑黑 AR Studio，還有綽貓喵夾公仔機小遊戲。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -168,7 +168,7 @@
   <div class="tools-bar">
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-      <input id="q" type="search" placeholder="搜尋工具，例如：PDF、輸入法、剪片、3D…" aria-label="搜尋工具" autocomplete="off">
+      <input id="q" type="search" placeholder="搜尋工具，例如：PDF、輸入法、剪片、3D、夾公仔…" aria-label="搜尋工具" autocomplete="off">
     </label>
     <div class="chips" role="group" aria-label="工具分類">
       <button class="chip" type="button" data-filter="all" aria-pressed="true">全部工具</button>
@@ -176,6 +176,7 @@
       <button class="chip" type="button" data-filter="type" aria-pressed="false">打字</button>
       <button class="chip" type="button" data-filter="video" aria-pressed="false">影片</button>
       <button class="chip" type="button" data-filter="3d" aria-pressed="false">3D・AR</button>
+      <button class="chip" type="button" data-filter="game" aria-pressed="false">遊戲</button>
     </div>
   </div>
 
@@ -264,27 +265,31 @@
       <p class="url">siuhakhak-clip.vercel.app</p>
     </article>
 
-    <!-- 4 模型檢查器 -->
-    <article class="card" data-cat="3d" data-keywords="3d 模型 glb obj stl vrm 檢查 貼圖 面數 骨骼">
+    <!-- 4 小黑黑模型檢查器 -->
+    <article class="card" data-cat="3d" data-keywords="小黑黑模型檢查器 3d 模型 glb obj stl vrm fbx 檢查 診斷 貼圖 面數 骨骼 本地 零上傳 shh model check">
       <div class="card-head">
         <div class="icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9L12 2.8Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.2"/></svg>
         </div>
         <div>
-          <h2>模型檢查器</h2>
-          <div class="tags"><span class="tag soon">免安裝・連結整理中</span><span class="tag">GLB / OBJ / STL / VRM</span></div>
+          <h2>小黑黑模型檢查器</h2>
+          <div class="tags"><span class="tag">免安裝・線上使用</span><span class="tag">純本地・零上傳</span><span class="tag">GLB / OBJ / STL / VRM / FBX</span></div>
         </div>
       </div>
-      <p class="desc">在瀏覽器打開 3D 模型，馬上檢查尺寸、面數、貼圖、上色方式、動作和 VRM 表情骨骼，還能多個檔案對照、截圖。檔案只在本地讀取，不會上傳。</p>
+      <p class="desc">純本地檢視與診斷：在瀏覽器打開 3D 模型，馬上檢查尺寸、面數、貼圖、上色方式、動作和 VRM 表情骨骼，還能多個檔案對照、截圖。支援 GLB、OBJ、STL、VRM 與 FBX，檔案只在本地讀取，不會上傳。</p>
       <div class="how">
         <h3>怎麼用</h3>
         <ol>
-          <li>選 GLB、OBJ、STL 或 VRM 檔案</li>
+          <li>點「開啟工具」，選 GLB、OBJ、STL、VRM 或 FBX 檔案</li>
           <li>看檢查報告與警告提示</li>
           <li>需要時截圖或對照另一個檔案</li>
         </ol>
       </div>
-      <span class="open-btn disabled" aria-disabled="true">連結整理中</span>
+      <a class="open-btn" href="https://shh-model-check.vercel.app/" target="_blank" rel="noopener">
+        開啟工具
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="url">shh-model-check.vercel.app</p>
     </article>
 
     <!-- 5 小黑黑 AR Studio -->
@@ -312,6 +317,33 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <p class="url">arstudio-eight.vercel.app</p>
+    </article>
+
+    <!-- 6 綽貓喵夾公仔機 -->
+    <article class="card" data-cat="game" data-keywords="綽貓喵 夾公仔機 夾娃娃機 遊戲 claw machine cheukcat 公仔 玩">
+      <div class="card-head">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.8" width="16" height="18.4" rx="2.5"/><path d="M4 16.5h16M8 2.8v3.2M12 6v3.2"/><path d="M12 9.2 9.6 12M12 9.2l2.4 2.8M9.6 12l-.7 2M14.4 12l.7 2"/><circle cx="8.6" cy="19" r="1.15"/><path d="M13.5 19h3.5"/></svg>
+        </div>
+        <div>
+          <h2>綽貓喵夾公仔機</h2>
+          <div class="tags"><span class="tag">免安裝・線上遊玩</span><span class="tag">小遊戲</span><span class="tag">綽貓喵</span></div>
+        </div>
+      </div>
+      <p class="desc">工具做累了，來夾一下公仔放鬆心情！綽貓喵主題夾公仔機，打開網頁就能玩，手機電腦都可以，看看你能夾到多少隻可愛公仔。</p>
+      <div class="how">
+        <h3>怎麼玩</h3>
+        <ol>
+          <li>點「開啟遊戲」進入夾公仔機</li>
+          <li>瞄準想要的公仔，控制夾子位置</li>
+          <li>放下夾子，看看有沒有夾中</li>
+        </ol>
+      </div>
+      <a class="open-btn" href="https://clawmachine-cyan.vercel.app/" target="_blank" rel="noopener">
+        開啟遊戲
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="url">clawmachine-cyan.vercel.app</p>
     </article>
 
   </main>
