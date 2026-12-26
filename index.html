@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>小黑黑工具箱｜SiuHakHak Toolbox</title>
-<meta name="description" content="小黑黑工具箱（SiuHakHak Toolbox）：免安裝、線上就能用的小工具集合：PSD/AI 線上看圖轉 PDF、九宮格筆劃輸入法、簡單剪片、模型檢查器、AR Studio。">
+<meta name="description" content="小黑黑工具箱（SiuHakHak Toolbox）：免安裝、線上就能用的小工具集合：PSD/AI 線上看圖轉 PDF、九宮格筆劃輸入法、小黑黑剪片室、模型檢查器、小黑黑 AR Studio。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -110,6 +110,7 @@
   .tag{font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:999px;
     background:var(--tag-bg); color:var(--tag-ink); border:1px solid rgba(255,158,192,.32)}
   .tag.soon{background:var(--soon-bg); color:var(--soon-ink)}
+  .tag.private{background:rgba(255,209,102,.15); color:#ffd98a; border-color:rgba(255,209,102,.48)}
   .desc{margin:14px 0 0; font-size:15.5px; line-height:1.75; color:var(--ink2); text-shadow:0 1px 8px rgba(10,2,12,.6)}
   .how{margin-top:14px; background:rgba(18,6,22,.38); border:1px solid rgba(255,158,192,.28); border-radius:18px; padding:14px 16px 12px}
   .how h3{margin:0 0 8px; font-size:13.5px; font-weight:900; color:#ff9ec0; letter-spacing:.04em}
@@ -210,17 +211,17 @@
     </article>
 
     <!-- 2 九宮格筆劃輸入法 -->
-    <article class="card" data-cat="type" data-keywords="輸入法 筆劃 九宮格 倉頡 速成 日文 假名 手寫 語音 打字 中文">
+    <article class="card" data-cat="type" data-keywords="輸入法 筆劃 九宮格 注音 倉頡 速成 日文 假名 手寫 語音 打字 中文 v1.2.3">
       <div class="card-head">
         <div class="icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg>
         </div>
         <div>
           <h2>九宮格筆劃輸入法</h2>
-          <div class="tags"><span class="tag">免安裝・線上使用</span><span class="tag">借電腦也能打字</span></div>
+          <div class="tags"><span class="tag">免安裝・線上使用</span><span class="tag">v1.2.3・六種模式</span><span class="tag">新增注音</span></div>
         </div>
       </div>
-      <p class="desc">用別人的電腦、沒有熟悉的輸入法也能打字。先打筆劃，再選部首或部件縮小範圍，不用一筆一劃打完；也有倉頡、速成、日文假名、手寫和語音輸入。</p>
+      <p class="desc">用別人的電腦、沒有熟悉的輸入法也能打字。先打筆劃，再選部首或部件縮小範圍，不用一筆一劃打完。v1.2.3 提供六種模式，包含注音、倉頡、速成、日文假名、手寫和語音輸入，習慣哪一種就用哪一種。</p>
       <div class="how">
         <h3>怎麼用</h3>
         <ol>
@@ -236,27 +237,31 @@
       <p class="url">q9-rust.vercel.app</p>
     </article>
 
-    <!-- 3 簡單剪片 -->
-    <article class="card" data-cat="video" data-keywords="剪片 影片 剪接 字幕 音樂 轉場 mp4 srt">
+    <!-- 3 小黑黑剪片室 -->
+    <article class="card" data-cat="video" data-keywords="小黑黑剪片室 剪片 影片 剪接 字幕 音樂 轉場 mp4 srt 本地 零上傳 siuhakhak clip">
       <div class="card-head">
         <div class="icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9.5h18M3 14.5h18M7.5 5v14M16.5 5v14"/></svg>
         </div>
         <div>
-          <h2>簡單剪片</h2>
-          <div class="tags"><span class="tag soon">免安裝・即將公開</span><span class="tag">無浮水印</span></div>
+          <h2>小黑黑剪片室</h2>
+          <div class="tags"><span class="tag">免安裝・線上使用</span><span class="tag">純本地・零上傳</span><span class="tag">無浮水印</span></div>
         </div>
       </div>
-      <p class="desc">只做最常用的剪接：排序、修剪、分割、加音樂和字幕，匯出沒有浮水印。影片在自己的裝置上處理，不用上傳，也不用學複雜的剪輯軟體。</p>
+      <p class="desc">主打純本地、零上傳：影片只在自己的裝置上處理，不會傳到任何伺服器，隱私更安心。只做最常用的剪接：排序、修剪、分割、加音樂和字幕，匯出沒有浮水印，也不用學複雜的剪輯軟體。</p>
       <div class="how">
         <h3>怎麼用</h3>
         <ol>
-          <li>選好影片片段，拖曳排順序</li>
+          <li>點「開啟工具」，選好影片片段並排順序</li>
           <li>調整每段開始、結束和速度</li>
           <li>加音樂、字幕，匯出完成</li>
         </ol>
       </div>
-      <span class="open-btn disabled" aria-disabled="true">即將公開，敬請期待</span>
+      <a class="open-btn" href="https://siuhakhak-clip.vercel.app/" target="_blank" rel="noopener">
+        開啟工具
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="url">siuhakhak-clip.vercel.app</p>
     </article>
 
     <!-- 4 模型檢查器 -->
@@ -282,18 +287,18 @@
       <span class="open-btn disabled" aria-disabled="true">連結整理中</span>
     </article>
 
-    <!-- 5 AR Studio -->
-    <article class="card" data-cat="3d" data-keywords="ar 3d 模型 qr 掃描 擴增實境 usdz glb 拍照">
+    <!-- 5 小黑黑 AR Studio -->
+    <article class="card" data-cat="3d" data-keywords="小黑黑 ar studio 小黑黑ar ar 3d 模型 qr 掃描 擴增實境 usdz glb 拍照 私用 未開放 登入">
       <div class="card-head">
         <div class="icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M12 7.5 16 9.7v4.6L12 16.5l-4-2.2V9.7L12 7.5Z"/><path d="M8 9.7l4 2.2 4-2.2M12 11.9v4.6"/></svg>
         </div>
         <div>
-          <h2>AR Studio</h2>
-          <div class="tags"><span class="tag soon">免安裝・連結整理中</span><span class="tag">掃 QR 看 3D</span></div>
+          <h2>小黑黑 AR Studio</h2>
+          <div class="tags"><span class="tag private">私用未開放</span><span class="tag">掃 QR 看 3D</span></div>
         </div>
       </div>
-      <p class="desc">把自己畫的 3D 模型放上網頁，掃 QR Code 就能在真實空間裡看到模型站在眼前，還能調整大小、角度和天氣氣氛，拍照分享給朋友。</p>
+      <p class="desc">把自己畫的 3D 模型放上網頁，掃 QR Code 就能在真實空間裡看到模型站在眼前，還能調整大小、角度和天氣氣氛，拍照分享給朋友。目前為私用工具，因設有登入系統及儲存空間限制，暫時未對外開放，需登入才能使用。</p>
       <div class="how">
         <h3>怎麼用</h3>
         <ol>
@@ -302,7 +307,11 @@
           <li>用手機掃描，在現實空間看模型</li>
         </ol>
       </div>
-      <span class="open-btn disabled" aria-disabled="true">連結整理中</span>
+      <a class="open-btn" href="https://arstudio-eight.vercel.app/" target="_blank" rel="noopener">
+        開啟工具（需登入）
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="url">arstudio-eight.vercel.app</p>
     </article>
 
   </main>
